@@ -1,0 +1,165 @@
+
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1033, #382064, #6542a6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: white;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+/* Main heading */
+h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.subtitle {
+    color: #d5c5f5;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+/* Checker box */
+.checker {
+    background: rgba(255, 255, 255, 0.10);
+    padding: 35px;
+    border-radius: 20px;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+/* Password input */
+.password-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #8d6bc5;
+    border-radius: 10px;
+    outline: none;
+    font-size: 16px;
+    min-width: 0;
+}
+
+input:focus {
+    border-color: #c5a3ff;
+    box-shadow: 0 0 8px #b18aff;
+}
+
+/* Show password button */
+button {
+    padding: 12px 18px;
+    background: #9b6bea;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #8050d0;
+}
+
+/* Strength section */
+.strength-section {
+    margin-top: 25px;
+}
+
+.strength-section p {
+    margin-bottom: 12px;
+}
+
+/* Progress bar */
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress {
+    width: 0%;
+    height: 100%;
+    background: #a855f7;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+/* Analysis section */
+h3 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+#analysis {
+    list-style: none;
+}
+
+#analysis li {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+#suggestion {
+    margin-top: 20px;
+    padding: 12px;
+    background: rgba(167, 139, 250, 0.15);
+    border-radius: 10px;
+    color: #e2d5ff;
+    line-height: 1.5;
+}
+
+/* Footer */
+.footer {
+    margin-top: 25px;
+    color: #d5c5f5;
+    font-size: 13px;
+}
+
+/* Mobile screen */
+@media (max-width: 500px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .checker {
+        padding: 22px;
+    }
+
+    .password-box {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Password Strength Checker</h1>
+
+        <p class="subtitle">
+            Check how secure your password is
+        </p>
+
+        <div class="checker">
+
+            <label for="password">Enter Your Password</label>
+
+            <div class="password-box">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                >
+
+                <button type="button" id="togglePassword">
+                    Show
+                </button>
+            </div>
+
+            <div class="strength-section">
+                <p>Password Strength:
+                    <span id="strength">Not Checked</span>
+                </p>
+
+                <div class="progress-bar">
+                    <div id="progress"></div>
+                </div>
+            </div>
+
+            <h3>Password Analysis</h3>
+
+            <ul id="analysis">
+                <li>Enter a password to begin analysis.</li>
+            </ul>
+
+            <div id="suggestion"></div>
+
+        </div>
+
+        <p class="footer">
+            AI-Based Password Security Analysis
+        </p>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/zxcvbn/4.4.2/zxcvbn.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
